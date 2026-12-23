@@ -68,8 +68,21 @@ xychart-beta
 
 ## Run it
 
-Open the notebook in Google Colab and choose **Runtime → Run all**.
-Embedding the documents takes about 13 minutes on the free CPU runtime.
+| File | What it is |
+|---|---|
+| [`hybrid_search.ipynb`](hybrid_search.ipynb) | The notebook, with all outputs and charts |
+| [`hybrid_search.py`](hybrid_search.py) | The same code as a plain Python script |
+| [`requirements.txt`](requirements.txt) | Libraries needed |
+
+[Open the notebook in Colab](https://colab.research.google.com/github/oladelematthew/hybrid-search-pubmed/blob/main/hybrid_search.ipynb)
+and choose **Runtime → Run all**, or run it locally:
+
+```bash
+pip install -r requirements.txt
+python hybrid_search.py
+```
+
+Embedding the documents takes about 13 minutes on Colab's free CPU runtime.
 
 ## Credits
 

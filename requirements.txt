@@ -1,0 +1,7 @@
+qdrant-client
+fastembed
+datasets
+transformers
+numpy
+pandas
+matplotlib
